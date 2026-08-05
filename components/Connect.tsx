@@ -16,7 +16,7 @@ export default function Connect() {
         className="mb-12 text-center"
       >
         <h2 className="text-2xl md:text-4xl font-bold mb-4">
-          Let's Connect
+          Let&apos;s Connect
         </h2>
         <div className="w-20 h-1 bg-primary mx-auto rounded-full" />
       </motion.div>

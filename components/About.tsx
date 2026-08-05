@@ -2,8 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
-import { LinkedinIcon, FileDown } from "lucide-react";
+import { GithubIcon, MailIcon } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useState } from "react";
 
@@ -59,7 +58,7 @@ export default function About() {
             <h2 className="text-2xl md:text-4xl font-bold">About Me</h2>
             <div className="space-y-4 text-base md:text-lg">
               <p>
-                Hi! I'm Muhammad Daffa Aradhana Adriansyah, a fresh graduate in Computer Science from Diponegoro University. I have experience developing full-stack web applications using Laravel, React.js, and MySQL, as well as building computer vision solutions with Python, YOLOv11, and Streamlit. I'm passionate about software engineering, data, and AI, and I'm eager to contribute, learn, and grow through real-world projects.
+                Hi! I&apos;m Muhammad Daffa Aradhana Adriansyah, a fresh graduate in Computer Science from Diponegoro University. I have experience developing full-stack web applications using Laravel, React.js, and MySQL, as well as building computer vision solutions with Python, YOLOv11, and Streamlit. I&apos;m passionate about software engineering, data, and AI, and I&apos;m eager to contribute, learn, and grow through real-world projects.
               </p>
             </div>
           </div>

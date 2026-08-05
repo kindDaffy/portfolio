@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
-import { MapPinIcon, BriefcaseIcon, ImageIcon } from "lucide-react";
+import { MapPinIcon, BriefcaseIcon } from "lucide-react";
 import Image from "next/image";
 
 export default function Experience() {

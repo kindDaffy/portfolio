@@ -27,7 +27,7 @@ const HeroContent = memo(() => (
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: 0.2 }}
     >
-      <span>Hi, I'm </span>
+      <span>Hi, I&apos;m </span>
       <span className="bg-gradient-to-r from-green-500 to-green-700 bg-clip-text text-transparent">
         Daffaadrn
       </span>
