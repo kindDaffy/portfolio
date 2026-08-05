@@ -20,7 +20,7 @@ const techStack = [
   },
   {
     name: "React",
-    icon: "reactjs",
+    icon: "react",
     color: "#61DAFB",
     category: "Frontend",
   },

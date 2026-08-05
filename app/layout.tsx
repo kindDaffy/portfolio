@@ -8,7 +8,7 @@ import type React from "react" // Added import for React
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Your Site Title",
+  title: "daffaadrn",
   description: "Your site description",
 }
 
