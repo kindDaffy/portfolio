@@ -12,15 +12,15 @@ export default function About() {
   return (
     <section
       id="about"
-      className="min-h-[90vh] flex items-center justify-center bg-background dark:bg-black"
+      className="min-h-[90vh] flex items-center justify-center pointer-events-none"
     >
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 pointer-events-auto">
         <motion.div
           ref={ref}
           initial={initial}
           animate={controls}
           transition={{ duration: 0.5 }}
-          className="flex flex-col md:flex-row items-center gap-12 max-w-6xl mx-auto"
+          className="flex flex-col md:flex-row items-center gap-12 max-w-6xl mx-auto pointer-events-auto"
         >
           {/* Profile Picture with Hover Effects */}
           <div className="md:w-1/2 flex justify-center">
@@ -32,11 +32,11 @@ export default function About() {
               transition={{ duration: 0.3 }}
             >
               <motion.div
-                className={`absolute inset-0 rounded-full ${isHovered ? "bg-green-500/50" : "bg-transparent"
+                className={`absolute inset-0 rounded-full ${isHovered ? "bg-orange-500/50" : "bg-transparent"
                   }`}
                 style={{
                   boxShadow: isHovered
-                    ? "0 0 40px rgba(0, 123, 255, 0.7)"
+                    ? "0 0 40px rgba(249, 115, 22, 0.7)" 
                     : "none",
                   transition:
                     "box-shadow 0.5s ease, background-color 0.5s ease",

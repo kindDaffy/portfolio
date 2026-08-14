@@ -22,12 +22,12 @@ export const BoxesCore = ({ className, ...rest }: { className?: string }) => {
 
   const colors = useMemo(
     () => [
-      "--sky-300",
-      "--pink-300",
-      "--green-300",
-      "--yellow-300",
-      "--blue-300",
-      "--indigo-300",
+      "--orange-300",
+      "--orange-400",
+      "--orange-500",
+      "--orange-600",
+      "--amber-400",
+      "--amber-500",
     ],
     []
   );

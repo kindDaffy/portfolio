@@ -4,7 +4,6 @@ import { motion, LazyMotion, domAnimation } from "framer-motion";
 import { ArrowDownIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TypeAnimation } from "react-type-animation";
-import { Boxes } from "@/components/ui/background-boxes";
 import { useEffect, useState, memo } from "react";
 import { Github, Linkedin, Mail, Instagram } from "lucide-react"
 import Link from "next/link"
@@ -28,7 +27,7 @@ const HeroContent = memo(() => (
       transition={{ duration: 0.5, delay: 0.2 }}
     >
       <span>Hi, I&apos;m </span>
-      <span className="bg-gradient-to-r from-green-500 to-green-700 bg-clip-text text-transparent">
+      <span className="text-orange-500">
         Daffaadrn
       </span>
     </motion.h1>
@@ -122,13 +121,11 @@ export default function Hero() {
     <LazyMotion features={domAnimation}>
       <section
         id="hero"
-        className="relative min-h-screen flex items-center justify-center pt-20 bg-background dark:bg-black"
+        className="relative min-h-screen flex items-center justify-center pt-20 pointer-events-none"
       >
-        <div className="absolute inset-0 w-full h-full">
-          <div className="absolute inset-0 w-full h-full z-20 pointer-events-none" />
-          <Boxes className="absolute inset-0 opacity-[0.25]" />
+        <div className="pointer-events-auto z-20 w-full h-full flex items-center justify-center">
+          <HeroContent />
         </div>
-        <HeroContent />
       </section>
     </LazyMotion>
   );

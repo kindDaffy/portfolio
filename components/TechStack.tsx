@@ -109,20 +109,21 @@ export default function TechStack() {
   return (
     <section
       id="tech-stack"
-      className="min-h-screen py-20 bg-background dark:bg-black"
+      className="min-h-screen py-20 pointer-events-none"
     >
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 pointer-events-none">
         <motion.div
           ref={ref}
           initial={initial}
           animate={controls}
           transition={{ duration: 0.5 }}
-          className="space-y-12"
+          className="space-y-12 pointer-events-auto"
         >
           <div className="text-center space-y-4">
             <h2 className="text-2xl md:text-4xl font-bold">
               My Tech Stack
             </h2>
+            <div className="w-20 h-1 bg-primary mx-auto rounded-full mb-6" />
             <p className="text-muted-foreground max-w-2xl mx-auto">
               Technologies and tools I use to bring ideas to life
             </p>

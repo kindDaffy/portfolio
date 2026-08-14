@@ -77,11 +77,11 @@ export default function Header() {
         <nav className="container mx-auto px-4 py-4 flex justify-between items-center">
           <motion.button
             onClick={scrollToTop}
-            className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/50 bg-clip-text text-transparent"
+            className="text-2xl font-bold"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            <span className="bg-gradient-to-r from-green-500 to-green-700 bg-clip-text text-transparent">
+            <span className="text-orange-500">
               Daffaadrn
             </span>
           </motion.button>

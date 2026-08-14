@@ -9,6 +9,7 @@ import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Connect from "@/components/Connect";
 import LoadingScreen from "@/components/LoadingScreen";
+import { Boxes } from "@/components/ui/background-boxes";
 
 export default function Page() {
   const [isLoading, setIsLoading] = useState(true);
@@ -36,26 +37,33 @@ export default function Page() {
   }
 
   return (
-  <main className="min-h-screen bg-background dark:bg-black relative overflow-x-hidden w-full">
-      <div className="relative z-10">
-        <Header />
+  <main className="min-h-screen bg-transparent relative overflow-x-hidden w-full">
+      {/* Fixed global background layer */}
+      <div className="fixed inset-0 w-full h-full z-0 pointer-events-auto bg-background dark:bg-black">
+        <Boxes className="absolute inset-0 opacity-[0.25]" />
+      </div>
+
+      <div className="relative z-10 pointer-events-none">
+        <div className="pointer-events-auto">
+          <Header />
+        </div>
         <div className="relative">
-          <section className="min-h-screen w-full" id="home">
+          <section className="min-h-screen w-full pointer-events-none" id="home">
             <Landing />
           </section>
-          <section className="min-h-screen w-full" id="about">
+          <section className="min-h-screen w-full pointer-events-none" id="about">
             <About />
           </section>
-          <section className="min-h-screen w-full" id="experience">
+          <section className="min-h-screen w-full pointer-events-none" id="experience">
             <Experience />
           </section>
-          <section className="min-h-screen w-full" id="projects">
+          <section className="min-h-screen w-full pointer-events-none" id="projects">
             <Projects />
           </section>
-          <section className="min-h-screen w-full" id="tech-stack">
+          <section className="min-h-screen w-full pointer-events-none" id="tech-stack">
             <TechStack />
           </section>
-          <section className="w-full" id="connect">
+          <section className="w-full pointer-events-none" id="connect">
             <Connect />
           </section>
         </div>
