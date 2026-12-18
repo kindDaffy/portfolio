@@ -57,7 +57,7 @@ export default function About() {
             <h2 className="text-2xl md:text-4xl font-bold">About Me</h2>
             <div className="space-y-4 text-base md:text-lg">
               <p>
-                Hi! I&apos;m Muhammad Daffa Aradhana Adriansyah, a fresh graduate in Computer Science from Diponegoro University. I have experience developing full-stack web applications using Laravel, React.js, and MySQL, as well as building computer vision solutions with Python, YOLOv11, and Streamlit. I&apos;m passionate about software engineering, data, and AI, and I&apos;m eager to contribute, learn, and grow through real-world projects.
+                Hi! I&apos;m Daffa, a Computer Science graduate from Diponegoro University. I'm passionate about building end-to-end technology, from full-stack web development to data and computer vision solutions. I enjoy connecting software engineering with AI to turn ideas into practical, real-world impact.
               </p>
             </div>
           </div>

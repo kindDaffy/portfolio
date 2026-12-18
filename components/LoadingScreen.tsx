@@ -16,7 +16,7 @@ export default function LoadingScreen({ isLoading }: LoadingScreenProps) {
           transition={{ duration: 0.5 }}
           className="fixed inset-0 z-50 flex items-center justify-center bg-background"
         >
-          <div className="text-4xl md:text-6xl font-bold">
+          <div className="text-4xl md:text-6xl font-bold font-heading tracking-tight">
             {"Daffaadrn".split("").map((letter, index) => (
               <motion.span
                 key={index}

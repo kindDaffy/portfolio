@@ -44,6 +44,7 @@ export default function Header() {
     { name: "Experience", id: "experience" },
     { name: "Projects", id: "projects" },
     { name: "Tech Stack", id: "tech-stack" },
+    { name: "Certificates", id: "certificates" },
     { name: "Connect", id: "connect" },
   ];
 
@@ -77,7 +78,7 @@ export default function Header() {
         <nav className="container mx-auto px-4 py-4 flex justify-between items-center">
           <motion.button
             onClick={scrollToTop}
-            className="text-2xl font-bold"
+            className="text-2xl font-bold font-heading tracking-tight"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
